@@ -15,8 +15,8 @@ below is what I can share.
 
 ### Running
 
-- [igel.kr](https://igel.kr) — personal start page
-- [proto.igel.kr](https://proto.igel.kr) — portfolio (Korean)
+- [igel.kr](https://igel.kr) — portfolio (Korean)
+- [book.igel.kr](https://book.igel.kr) — personal start page
 
 ### Usually working with
 
